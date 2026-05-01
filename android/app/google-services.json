@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "687357604916",
+    "project_id": "hostelease-5e11d",
+    "storage_bucket": "hostelease-5e11d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:687357604916:android:9e521b12d58c7646704661",
+        "android_client_info": {
+          "package_name": "com.example.hostel_ease"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAY5x2CgPAn7hWhJ11vV7GmMP1ExFpwE0g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
